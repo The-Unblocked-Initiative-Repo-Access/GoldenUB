@@ -1,1 +1,6 @@
-Pr0xyfox - Extremely fast , versatile, unique, easy to implement.
+
+---- ENGINES/GROUND UP ----
+Pr0xyfox - PROS: Extremely fast , versatile, unique, easy to implement. CONS: Large, Takes up a lot of computer power.
+---- GENERAL/UBG STIES ----
+Proxykit - PROS: Fastest proxy, lots of choices, versatile. CONS: All ai, Not ment to be implemented, No games.
+---- PRODUCTS/FRAMEWORKS ----
